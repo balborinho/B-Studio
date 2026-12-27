@@ -2,15 +2,15 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
-        <title>B-Studio — Balborinho Animation Production Manager</title>
+        <title>B-Studio — Balborinho Animation Production Tracker</title>
         
 
-<meta name="description" content="A simple, open-source tool for managing animation projects, shots, tasks, and production workflows.">
+<meta name="description" content="A simple, open-source tool for managing animation projects, tracking, shots, tasks, and production workflows.">
 <meta name="author" content="nafergo & Balborinho">
 <link rel="canonical" href="https://balborinho.com/B-Studio/">
 
 <meta property="og:title" content="B-Studio">
-<meta property="og:description" content="A simple, open-source tool for managing animation projects, shots, tasks, and production workflows.">
+<meta property="og:description" content="A simple, open-source tool for managing animation projects, tracking, shots, tasks, and production workflows.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://balborinho.com/B-Studio/">
 <meta property="og:image" content="">
@@ -33,7 +33,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
 
-<body><div id="lock"><form onsubmit="unlock(event)"><h2>B-Studio</h2><p id="lmsg" class="muted"></p><input id="pw" type="password" placeholder="Password" required><input id="pw2" type="password" placeholder="Repeat password" hidden><button class="primary">Enter</button></form></div><div class="app"><aside class="side"><div class="brand"><img src="logo-bbr.svg" alt="B-Studio logo" onerror="this.style.display='none'"><span>B-Studio</span></div><div class="brand-sub">Balborinho Animation Production Manager</div><div id="navDashboard" class="nav active" onclick="dashboard()"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Dashboard</div><div id="navProjects" class="nav active" onclick="projects()"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> Projects</div><div id="navTemplates" class="nav" onclick="templates()"><i class="fa-solid fa-list" aria-hidden="true"></i> Templates</div><div id="navUsers" class="nav" onclick="users()"><i class="fa-solid fa-users" aria-hidden="true"></i> Users</div><hr><button onclick="location.reload()">Lock</button><button onclick="changePassword()">Change password</button><button onclick="connectTasksFile()">Open / Connect tasks.json</button><button onclick="exportDB()">Save tasks.json</button><input id="imp" type="file" accept=".json,application/json" hidden onchange="importDB(event)"><div id="fileStatus" style="font-size:11px;color:#aeb4bc;margin-top:8px;line-height:1.4">Storage: local backup</div><div class="side-footer">
+<body><div id="lock"><form onsubmit="unlock(event)"><h2>B-Studio</h2><p id="lmsg" class="muted"></p><input id="pw" type="password" placeholder="Password" required><input id="pw2" type="password" placeholder="Repeat password" hidden><button class="primary">Enter</button></form></div><div class="app"><aside class="side"><div class="brand"><img src="logo-bbr.svg" alt="B-Studio logo" onerror="this.style.display='none'"><span>B-Studio</span></div><div class="brand-sub">Balborinho Animation Production Tracker</div><div id="navDashboard" class="nav active" onclick="dashboard()"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Dashboard</div><div id="navProjects" class="nav active" onclick="projects()"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> Projects</div><div id="navTemplates" class="nav" onclick="templates()"><i class="fa-solid fa-list" aria-hidden="true"></i> Templates</div><div id="navUsers" class="nav" onclick="users()"><i class="fa-solid fa-users" aria-hidden="true"></i> Users</div><hr><button onclick="location.reload()">Lock</button><button onclick="changePassword()">Change password</button><button onclick="connectTasksFile()">Open / Connect tasks.json</button><button onclick="exportDB()">Save tasks.json</button><input id="imp" type="file" accept=".json,application/json" hidden onchange="importDB(event)"><div id="fileStatus" style="font-size:11px;color:#aeb4bc;margin-top:8px;line-height:1.4">Storage: local backup</div><div class="side-footer">
     <a href="https://github.com/balborinho/B-Studio" target="_blank" rel="noopener">B-Studio repository</a><br />
     <a href="https://balborinho.com" target="_blank" rel="noopener">Balborinho</a> | 2026</div></aside><main class="main"><header class="top"><h1 id="title">Projects</h1><div id="actions"></div></header><section id="content" class="content"></section></main></div><div id="modal" class="modal-bg"><div class="modal"><div class="mh"><b id="mtitle"></b><button onclick="closeModal()">×</button></div><div id="mbody" class="mb"></div><div id="mfoot" class="mf"></div></div></div>
 <script>
