@@ -1,7 +1,7 @@
 # B-Studio
 Balborinho Animation Production Tracker
 
-Note: most updated version inside folder "new" 
+Note: **latest version is inside folder "new"**. The version available in the main folder is older and as in kept only  for legacy issues. Will be replaced soon. 
 
 # Quickstart Guide
 
